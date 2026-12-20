@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — OrgPulse for Salesforce</title>
+  <link rel="icon" type="image/png" href="icon-128.png" />
+  <style>
+    :root { --navy:#032d60; --blue:#0176d3; --bg:#f3f4f6; --surface:#ffffff; --border:#dddbda; --text:#181818; --secondary:#444444; --muted:#5c5c5c; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:'Salesforce Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:16px 24px; }
+    .nav { max-width:860px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; color:#fff; text-decoration:none; }
+    .brand img { width:28px; height:28px; border-radius:6px; }
+    nav a { color:#cfe0f5; text-decoration:none; font-size:13.5px; font-weight:600; margin-left:18px; }
+    nav a:hover { color:#fff; }
+    main { max-width:860px; margin:32px auto; padding:0 24px 48px; }
+    article { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:32px; }
+    h1 { margin:0 0 6px; font-size:26px; color:var(--navy); }
+    h2 { margin:24px 0 8px; font-size:17px; color:var(--navy); }
+    p, li { color:var(--secondary); font-size:14.5px; }
+    ul { padding-left:20px; display:grid; gap:8px; }
+    .meta { font-size:13px; color:var(--muted); margin-bottom:20px; }
+    code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; background:#f3f4f6; padding:1px 5px; border-radius:4px; color:var(--navy); }
+    a { color:var(--blue); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a class="brand" href="./"><img src="icon-128.png" alt="OrgPulse icon" /><span>OrgPulse</span></a>
+      <nav>
+        <a href="./">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 20, 2026 &middot; Product: OrgPulse — Code &amp; Flow Search for Salesforce &middot; Developer: Corey Lawrence</p>
+      <p>OrgPulse is an independent developer tool and is not affiliated with, endorsed by, or sponsored by Salesforce, Inc.</p>
+
+      <h2>1. Architecture &amp; Data Locality</h2>
+      <p>OrgPulse operates 100% client-side inside your Chrome browser. There is no OrgPulse backend server, no analytics tracking, no telemetry, and no third-party advertising.</p>
+
+      <h2>2. Information OrgPulse Accesses</h2>
+      <ul>
+        <li><strong>Salesforce Session Cookie (<code>sid</code>):</strong> Using the browser <code>cookies</code> permission scoped strictly to <code>*.salesforce.com</code>, <code>*.force.com</code>, <code>*.salesforce-setup.com</code>, and <code>*.visualforce.com</code>, OrgPulse reads your active session cookie solely in memory to send read-only REST and Tooling API (<code>v62.0</code>) requests directly from your browser to your logged-in Salesforce org. OrgPulse never transmits, stores remotely, or logs your session cookie or credentials.</li>
+        <li><strong>Salesforce Metadata &amp; Source Code:</strong> Apex Classes, Apex Triggers, Visualforce pages, LWC/Aura bundles, Custom Objects, Custom Fields, Validation Rules, and Flow metadata retrieved from your org are indexed locally inside your browser's <code>IndexedDB</code> (<code>orgpulse_metadata_v1</code>) for fast search, preview, and diffing. This data never leaves your device.</li>
+        <li><strong>Local Workspace Data (<code>chrome.storage.local</code>):</strong> Pinned bookmarks, recent jump history, saved search queries, theme preference, metadata snapshots, and local trial counters are stored solely on your device. You may delete them anytime by clearing extension data or uninstalling OrgPulse.</li>
+        <li><strong>Optional Pro Subscription (ExtensionPay &amp; Stripe):</strong> If you upgrade to OrgPulse Pro ($12/month or $99/year), payment processing and license verification are handled directly by <a href="https://extensionpay.com" rel="noreferrer">ExtensionPay</a> and <a href="https://stripe.com" rel="noreferrer">Stripe</a>. OrgPulse communicates with <code>https://extensionpay.com/*</code> only to check subscription status and never sees or stores payment card details.</li>
+      </ul>
+
+      <h2>3. Data Sharing &amp; Selling</h2>
+      <p>OrgPulse does not sell, rent, trade, or transfer any user data or Salesforce org metadata to third parties.</p>
+
+      <h2>4. Chrome Web Store Limited Use Compliance</h2>
+      <p>OrgPulse's use and transfer of information received from Google APIs and browser permissions adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+
+      <h2>5. Contact</h2>
+      <p>For privacy questions or deletion requests, please open an issue at <a href="https://github.com/CoreyMLawrence/orgpulse-public/issues">github.com/CoreyMLawrence/orgpulse-public/issues</a>.</p>
+    </article>
+  </main>
+</body>
+</html>
