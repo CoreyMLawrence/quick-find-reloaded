@@ -3,147 +3,42 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OrgPulse — Code &amp; Flow Search for Salesforce</title>
+  <title>Quick Find Reloaded for Salesforce</title>
   <meta name="description" content="Instant Cmd+K code, LWC, metadata, and deep Flow search built directly on official Salesforce Tooling APIs. 100% client-side Manifest V3 Chrome extension." />
   <link rel="icon" type="image/png" href="icon-128.png" />
   <style>
-    :root {
-      --navy: #032d60;
-      --blue: #0176d3;
-      --blue-hover: #014486;
-      --bg: #f3f4f6;
-      --surface: #ffffff;
-      --border: #dddbda;
-      --text: #181818;
-      --secondary: #444444;
-      --muted: #5c5c5c;
-    }
+    :root { --navy:#032d60; --blue:#0176d3; --blue-hover:#014486; --bg:#f3f4f6; --surface:#ffffff; --border:#dddbda; --text:#181818; --secondary:#444444; --muted:#5c5c5c; }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: 'Salesforce Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-    }
-    header {
-      background: var(--navy);
-      color: #ffffff;
-      padding: 16px 24px;
-    }
-    .nav {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      font-size: 16px;
-      color: #ffffff;
-      text-decoration: none;
-    }
-    .brand img { width: 28px; height: 28px; border-radius: 6px; }
-    nav a {
-      color: #cfe0f5;
-      text-decoration: none;
-      font-size: 13.5px;
-      font-weight: 600;
-      margin-left: 18px;
-    }
-    nav a:hover { color: #ffffff; }
-    main {
-      max-width: 960px;
-      margin: 32px auto;
-      padding: 0 24px 48px;
-    }
-    .hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 36px 32px;
-      margin-bottom: 24px;
-    }
-    h1 {
-      margin: 0 0 12px;
-      font-size: 30px;
-      line-height: 1.2;
-      color: var(--navy);
-      letter-spacing: -0.02em;
-    }
-    .lead {
-      margin: 0 0 20px;
-      max-width: 66ch;
-      color: var(--secondary);
-      font-size: 16px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 10px 18px;
-      border-radius: 5px;
-      font-size: 14px;
-      font-weight: 600;
-      text-decoration: none;
-      margin-right: 10px;
-    }
-    .btn-primary {
-      background: var(--blue);
-      color: #ffffff;
-      border: 1px solid var(--blue);
-    }
-    .btn-primary:hover { background: var(--blue-hover); border-color: var(--blue-hover); }
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--navy);
-      border: 1px solid #c9c9c9;
-    }
-    .btn-secondary:hover { background: var(--bg); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 22px;
-    }
-    .card h2 {
-      margin: 0 0 8px;
-      font-size: 17px;
-      color: var(--navy);
-    }
-    .card p, .card ul {
-      margin: 0;
-      font-size: 14px;
-      color: var(--secondary);
-    }
-    .card ul { padding-left: 18px; display: grid; gap: 6px; margin-top: 8px; }
-    .card li strong { color: var(--text); }
-    footer {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 0 24px 36px;
-      color: var(--muted);
-      font-size: 12.5px;
-    }
-    footer a { color: var(--blue); text-decoration: none; }
+    body { margin:0; font-family:'Salesforce Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    header { background:var(--navy); color:#ffffff; padding:16px 24px; }
+    .nav { max-width:960px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; color:#ffffff; text-decoration:none; }
+    .brand img { width:28px; height:28px; border-radius:6px; }
+    nav a { color:#cfe0f5; text-decoration:none; font-size:13.5px; font-weight:600; margin-left:18px; }
+    nav a:hover { color:#ffffff; }
+    main { max-width:960px; margin:32px auto; padding:0 24px 48px; }
+    .hero { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:36px 32px; margin-bottom:24px; }
+    h1 { margin:0 0 12px; font-size:30px; line-height:1.2; color:var(--navy); letter-spacing:-0.02em; }
+    .lead { margin:0 0 20px; max-width:66ch; color:var(--secondary); font-size:16px; }
+    .btn { display:inline-block; padding:10px 18px; border-radius:5px; font-size:14px; font-weight:600; text-decoration:none; margin-right:10px; }
+    .btn-primary { background:var(--blue); color:#ffffff; border:1px solid var(--blue); }
+    .btn-primary:hover { background:var(--blue-hover); border-color:var(--blue-hover); }
+    .btn-secondary { background:var(--surface); color:var(--navy); border:1px solid #c9c9c9; }
+    .btn-secondary:hover { background:var(--bg); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(270px, 1fr)); gap:16px; margin-bottom:24px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:22px; }
+    .card h2 { margin:0 0 8px; font-size:17px; color:var(--navy); }
+    .card p, .card ul { margin:0; font-size:14px; color:var(--secondary); }
+    .card ul { padding-left:18px; display:grid; gap:6px; margin-top:8px; }
+    .card li strong { color:var(--text); }
+    footer { max-width:960px; margin:0 auto; padding:0 24px 36px; color:var(--muted); font-size:12.5px; }
+    footer a { color:var(--blue); text-decoration:none; }
   </style>
 </head>
 <body>
   <header>
     <div class="nav">
-      <a class="brand" href="./">
-        <img src="icon-128.png" alt="OrgPulse icon" />
-        <span>OrgPulse</span>
-      </a>
+      <a class="brand" href="./"><img src="icon-128.png" alt="Quick Find Reloaded icon" /><span>Quick Find Reloaded</span></a>
       <nav>
         <a href="./">Overview</a>
         <a href="privacy.html">Privacy Policy</a>
@@ -171,8 +66,8 @@
         </ul>
       </article>
       <article class="card">
-        <h2>OrgPulse Pro</h2>
-        <p>$12/month or $99/year via ExtensionPay &amp; Stripe. Includes a 14-day / 15-action free trial.</p>
+        <h2>Pro ($12/mo or $99/yr)</h2>
+        <p>Includes a 14-day / 15-action free trial via ExtensionPay &amp; Stripe.</p>
         <ul>
           <li><strong>Deep Flow search:</strong> Full-text and regex across formulas, decisions, custom errors, fault paths, and subflows.</li>
           <li><strong>Snapshot diff:</strong> Side-by-side comparison across revisions or Sandbox and Production org tabs.</li>
@@ -182,7 +77,7 @@
       <article class="card">
         <h2>100% client-side</h2>
         <ul>
-          <li>No OrgPulse backend server receives your Salesforce org code or metadata.</li>
+          <li>No external backend server receives your Salesforce org code or metadata.</li>
           <li>Indexed locally in browser <code>IndexedDB</code> for sub-50ms search speed.</li>
           <li>Least-privilege Manifest V3 permissions: <code>storage</code>, <code>sidePanel</code>, and <code>cookies</code> scoped strictly to Salesforce domains.</li>
         </ul>
@@ -190,7 +85,7 @@
     </section>
   </main>
   <footer>
-    OrgPulse is an independent developer tool and is not affiliated with, endorsed by, or sponsored by Salesforce, Inc. &middot;
+    Quick Find Reloaded for Salesforce is an independent developer tool and is not affiliated with, endorsed by, or sponsored by Salesforce, Inc. &middot;
     <a href="privacy.html">Privacy Policy</a> &middot;
     <a href="support.html">Support</a>
   </footer>
