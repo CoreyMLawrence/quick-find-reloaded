@@ -40,7 +40,7 @@
   <main>
     <article>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective Date: December 20, 2026 &middot; Product: Quick Find Reloaded for Salesforce &middot; Developer: Corey Lawrence</p>
+      <p class="meta">Effective Date: December 25, 2026 &middot; Product: Quick Find Reloaded for Salesforce &middot; Developer: Corey Lawrence</p>
       <p>Quick Find Reloaded for Salesforce is an independent developer tool and is not affiliated with, endorsed by, or sponsored by Salesforce, Inc.</p>
 
       <h2>1. Architecture &amp; Data Locality</h2>
@@ -50,8 +50,8 @@
       <ul>
         <li><strong>Salesforce Session Cookie (<code>sid</code>):</strong> Using the browser <code>cookies</code> permission scoped strictly to <code>*.salesforce.com</code>, <code>*.force.com</code>, <code>*.salesforce-setup.com</code>, and <code>*.visualforce.com</code>, Quick Find Reloaded reads your active session cookie solely in memory to send read-only REST and Tooling API (<code>v62.0</code>) requests directly from your browser to your logged-in Salesforce org. It never transmits, stores remotely, or logs your session cookie or credentials.</li>
         <li><strong>Salesforce Metadata &amp; Source Code:</strong> Apex Classes, Apex Triggers, Visualforce pages, LWC/Aura bundles, Custom Objects, Custom Fields, Validation Rules, and Flow metadata retrieved from your org are indexed locally inside your browser's <code>IndexedDB</code> for fast search, preview, and diffing. This data never leaves your device.</li>
-        <li><strong>Local Workspace Data (<code>chrome.storage.local</code>):</strong> Pinned bookmarks, recent jump history, saved search queries, theme preference, metadata snapshots, and local trial counters are stored solely on your device. You may delete them anytime by clearing extension data or uninstalling the extension.</li>
-        <li><strong>Optional Pro Subscription (ExtensionPay &amp; Stripe):</strong> If you upgrade to Pro ($12/month or $99/year), payment processing and license verification are handled directly by <a href="https://extensionpay.com" rel="noreferrer">ExtensionPay</a> and <a href="https://stripe.com" rel="noreferrer">Stripe</a>. The extension communicates with <code>https://extensionpay.com/*</code> only to check subscription status and never sees or stores payment card details.</li>
+        <li><strong>Local Workspace Data (<code>chrome.storage.local</code>):</strong> Pinned bookmarks, recent jump history, saved search queries, theme preference, floating button visibility, metadata snapshots, and local trial counters are stored solely on your device. You may clear indexed org metadata anytime using the in-app <strong>Clear org cache</strong> button under Workspace, or clear all data by uninstalling the extension.</li>
+        <li><strong>Optional Pro Subscription (ExtensionPay &amp; Stripe):</strong> If you upgrade to Pro ($12/month or $99/year), payment processing and license verification are handled externally by <a href="https://extensionpay.com" rel="noreferrer">ExtensionPay</a> and <a href="https://stripe.com" rel="noreferrer">Stripe</a> (billed by the independent developer, not Google). ExtensionPay stores an anonymous extension license key in Chrome's <code>chrome.storage.sync</code> so active licenses follow you across signed-in Chrome profiles. The extension communicates with <code>https://extensionpay.com/*</code> only to check subscription status and never sees or stores payment card details.</li>
       </ul>
 
       <h2>3. Data Sharing &amp; Selling</h2>
@@ -61,7 +61,7 @@
       <p>Use and transfer of information received from Google APIs and browser permissions adheres strictly to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
 
       <h2>5. Contact</h2>
-      <p>For privacy questions or deletion requests, please open an issue at <a href="https://github.com/CoreyMLawrence/quick-find-reloaded/issues">github.com/CoreyMLawrence/quick-find-reloaded/issues</a>.</p>
+      <p>For privacy questions or deletion requests, email <a href="mailto:bookiq.tube@gmail.com">bookiq.tube@gmail.com</a> or open an issue at <a href="https://github.com/CoreyMLawrence/quick-find-reloaded/issues">github.com/CoreyMLawrence/quick-find-reloaded/issues</a>.</p>
     </article>
   </main>
 </body>
