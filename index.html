@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Quick Find Reloaded for Salesforce</title>
-  <meta name="description" content="Instant Cmd+K code, LWC, metadata, and deep Flow search built directly on official Salesforce Tooling APIs. 100% client-side Manifest V3 Chrome extension." />
+  <meta name="description" content="Instant Cmd+K code, LWC, metadata, Where Used, and deep Flow search built on Salesforce Tooling APIs. 100% client-side Manifest V3 Chrome extension." />
   <link rel="icon" type="image/png" href="icon-128.png" />
   <style>
     :root { --navy:#032d60; --blue:#0176d3; --blue-hover:#014486; --bg:#f3f4f6; --surface:#ffffff; --border:#dddbda; --text:#181818; --secondary:#444444; --muted:#5c5c5c; }
@@ -50,7 +50,7 @@
     <section class="hero">
       <h1>Instant code and Flow search for Salesforce</h1>
       <p class="lead">
-        Press Cmd+K (Mac) or Ctrl+K (Windows/Linux) on Salesforce Lightning, Salesforce Go Setup Home, or Sandbox tabs—or dock the Chrome Side Panel—to search org metadata directly via official Salesforce Tooling and REST APIs (v62.0). Zero DOM scraping and zero external backend servers.
+        Press Cmd+K (Mac) or Ctrl+K (Windows/Linux) on Salesforce Lightning, Salesforce Go Setup Home, or Sandbox tabs—or dock the Chrome Side Panel—to search org metadata directly via Salesforce Tooling and REST APIs (v62.0). Zero DOM scraping and zero external backend servers.
       </p>
       <a class="btn btn-primary" href="privacy.html">Privacy Policy</a>
       <a class="btn btn-secondary" href="support.html">Get Support</a>
@@ -58,20 +58,20 @@
 
     <section class="grid">
       <article class="card">
-        <h2>Free forever</h2>
+        <h2>Core metadata search</h2>
         <ul>
-          <li><strong>Metadata search:</strong> Apex Classes, Apex Triggers, Visualforce Pages, LWC, Aura, Custom Objects, Custom Fields, and Validation Rules.</li>
-          <li><strong>Source viewer:</strong> Syntax highlighting, in-file search, and line-number deep links.</li>
-          <li><strong>Local workspace:</strong> Pinned bookmarks, saved queries, and recent jump history.</li>
+          <li><strong>Metadata search:</strong> Apex Classes, Apex Triggers, Visualforce Pages, LWC, Aura, Custom Objects, Custom Fields (with data types), and Validation Rules — plus prefix filters and regex.</li>
+          <li><strong>Where Used impact:</strong> Trace references across Apex, Triggers, LWC tags, and Validation Rules with 1-click Copy and line-number deep links.</li>
+          <li><strong>Local workspace:</strong> Pinned bookmarks, saved queries, jump history, Light/Dark theme, and floating button toggle.</li>
         </ul>
       </article>
       <article class="card">
         <h2>Pro ($12/mo or $99/yr)</h2>
-        <p>Includes a 14-day / 15-action free trial via ExtensionPay &amp; Stripe.</p>
+        <p>Includes a 14-day / 15-action trial via ExtensionPay &amp; Stripe.</p>
         <ul>
-          <li><strong>Deep Flow search:</strong> Full-text and regex across formulas, decisions, custom errors, fault paths, and subflows.</li>
-          <li><strong>Snapshot diff:</strong> Side-by-side comparison across revisions or Sandbox and Production org tabs.</li>
-          <li><strong>Audit export:</strong> One-click CSV and Markdown compliance reports.</li>
+          <li><strong>Deep Flow search:</strong> Full-text and regex across formulas, decisions, custom errors, fault paths, and subflows (up to 250 versions).</li>
+          <li><strong>Snapshot diff:</strong> Side-by-side inline-highlighted comparison across Active vs Draft Flows or Sandbox and Production org tabs.</li>
+          <li><strong>Audit export:</strong> One-click CSV and Markdown compliance and Where Used impact reports.</li>
         </ul>
       </article>
       <article class="card">
